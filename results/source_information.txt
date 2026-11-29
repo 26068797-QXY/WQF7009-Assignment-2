@@ -1,0 +1,13 @@
+Assignment 2: XAI on MRI Data
+
+Dataset:
+https://github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet
+
+Starter project:
+https://github.com/deepfindr/xai-series
+
+Starter script:
+https://github.com/deepfindr/xai-series/blob/master/05_lrp.py
+
+Model: VGG16
+XAI methods: LRP and Grad-CAM

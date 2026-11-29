@@ -1,0 +1,14 @@
+{
+    "original_training_images": 2870,
+    "original_testing_images": 394,
+    "unique_training_images": 2769,
+    "unique_testing_images": 314,
+    "training_duplicates": 101,
+    "testing_duplicates": 80,
+    "shared_unique_images": 213,
+    "overlapping_training_images": 244,
+    "overlapping_testing_images": 251,
+    "cleaned_training_images": 2556,
+    "deduplicated_testing_images": 314,
+    "remaining_exact_overlap": 0
+}

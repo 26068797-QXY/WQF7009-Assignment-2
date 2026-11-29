@@ -1,0 +1,5 @@
+Class,Training,Validation,Original Testing,Unique Testing
+glioma_tumor,641,161,100,84
+meningioma_tumor,568,142,115,113
+no_tumor,197,49,105,81
+pituitary_tumor,638,160,74,36

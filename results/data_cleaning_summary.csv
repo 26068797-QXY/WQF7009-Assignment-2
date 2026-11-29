@@ -1,0 +1,5 @@
+Class,Original Training,Cleaned Training,Original Testing,Unique Testing
+glioma_tumor,826,802,100,84
+meningioma_tumor,822,710,115,113
+no_tumor,395,246,105,81
+pituitary_tumor,827,798,74,36

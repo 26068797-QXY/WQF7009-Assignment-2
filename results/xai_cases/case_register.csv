@@ -1,0 +1,7 @@
+Case,Description,Image Index,Image File,True Label,Predicted Label,Target Index,Prediction Probability,Correct,LRP Display Scale,GradCAM Raw Maximum
+A,Correct Glioma,151,glioma_tumor/image(68).jpg,glioma_tumor,glioma_tumor,0,0.9983075857162476,True,0.006356983445584774,0.08670440316200256
+B,Correct Meningioma,190,meningioma_tumor/image(65).jpg,meningioma_tumor,meningioma_tumor,1,0.7960036396980286,True,0.0029783090576529503,0.043002400547266006
+C,Correct Pituitary,253,pituitary_tumor/image(38).jpg,pituitary_tumor,pituitary_tumor,3,0.9946104288101196,True,0.008904495276510715,0.06696058064699173
+D,Correct No Tumor,277,no_tumor/image(18).jpg,no_tumor,no_tumor,2,0.9992883801460266,True,0.0020262093748897314,0.03693332523107529
+E,False Negative,285,glioma_tumor/image(30).jpg,glioma_tumor,no_tumor,2,0.9979816675186157,False,0.0022718352265655994,0.04139348492026329
+F,False Positive,287,no_tumor/image(46).jpg,no_tumor,glioma_tumor,0,0.9755321741104126,False,0.0032446780242025852,0.047052301466464996
